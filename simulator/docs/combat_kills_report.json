@@ -1,0 +1,13 @@
+{
+ "reward_match": 1231,
+ "no_reward_event": 17,
+ "reward_anomalies": [],
+ "hp_drop_vs_hit_events": {
+  "n": 3681,
+  "exact_frac": 1.0,
+  "p50": 1.9073486328125e-06,
+  "p95": 3.814697265625e-06
+ },
+ "checked": 3681,
+ "dead_after": 1251
+}
